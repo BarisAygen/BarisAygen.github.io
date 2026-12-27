@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Micro Legends Drop Rates - Baris Aygen</title>
+  <meta name="description" content="The chance of each rarity in every Micro Legends card pack.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/Icon.png">
+  <link rel="shortcut icon" href="img/favicon-32x32.png">
+  <style>
+    .rates { overflow-x: auto; margin: 10px 0 20px; }
+    .rates table { border-collapse: collapse; width: 100%; min-width: 480px; color: #444; font-size: 15px; }
+    .rates th, .rates td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5e5e5; }
+    .rates th { font-weight: 600; color: #333; }
+  </style>
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <main class="main-content">
+    <section class="project-row" style="display:block;">
+      <div class="project-info">
+        <h2 class="project-title">Micro Legends Drop Rates</h2>
+        <p class="project-description">
+          <strong>Last updated:</strong> December 27, 2026
+        </p>
+        <p class="project-description">
+          Card packs in Micro Legends give random fighter cards. This page shows how likely each rarity is in every pack.
+        </p>
+        <h3 style="font-size: 20px; font-weight: 600; margin: 30px 0 15px 0; color: #333;">Card Packs</h3>
+        <p class="project-description">
+          The chances are for each card in the pack. A pack with three cards draws three times.
+        </p>
+        <div class="rates">
+          <table>
+            <thead>
+              <tr><th>Pack</th><th>Cards</th><th>Credits</th><th>Rare</th><th>Epic</th><th>Legendary</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Rookie Pack</td><td>1</td><td>30</td><td>90%</td><td>10%</td><td>0%</td></tr>
+              <tr><td>Veteran Pack</td><td>1</td><td>50</td><td>84.2%</td><td>14.9%</td><td>1%</td></tr>
+              <tr><td>Double Pack</td><td>2</td><td>250</td><td>75%</td><td>23.5%</td><td>1.5%</td></tr>
+              <tr><td>Champion Pack</td><td>3</td><td>500</td><td>65%</td><td>33%</td><td>2%</td></tr>
+              <tr><td>Royal Pack</td><td>1</td><td>1500</td><td>0%</td><td>0%</td><td>100%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="project-description">
+          Percentages are rounded to one decimal, so a row may not add up to exactly 100%.
+        </p>
+        <h3 style="font-size: 20px; font-weight: 600; margin: 30px 0 15px 0; color: #333;">Packs in Offers</h3>
+        <p class="project-description">
+          Packs that come inside an offer have the same chances as the packs above.
+        </p>
+        <ul style="color: #666; line-height: 1.6; margin-left: 20px;">
+          <li><strong>Welcome Offer:</strong> 1 Rookie Pack</li>
+          <li><strong>Legends' Dinner:</strong> 3 Champion Packs and 1 Royal Pack</li>
+          <li><strong>Legends' Picnic:</strong> 5 Royal Packs</li>
+        </ul>
+        <h3 style="font-size: 20px; font-weight: 600; margin: 30px 0 15px 0; color: #333;">New Cards and Duplicates</h3>
+        <p class="project-description">
+          The rarity is drawn first, then a fighter of that rarity. Within a rarity, a fighter you already own is 8 times as likely as one you do not own yet. Extra copies level up your fighter, and copies beyond the maximum turn into dust.
+        </p>
+        <p class="project-description">
+          The first two Rookie Packs and the first Veteran Pack you open always give a fighter you do not own yet. If you already own every available fighter of the drawn rarity, the card comes from another rarity.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="header.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
