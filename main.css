@@ -806,3 +806,45 @@ img.lazy.loaded {
 .project-button i {
     font-size: 1rem;
 }
+
+/* Apps not in the App Store yet */
+.app-soon,
+.app-soon:hover {
+    background: #f1f5f9;
+    color: #64748b;
+    border-color: #e2e8f0;
+    transform: none;
+    box-shadow: none;
+    cursor: default;
+}
+
+/* Apps stay three by three on small screens: icon on top, name and button below */
+@media (max-width: 900px) {
+    .apps-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .app-card {
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 0.75rem 0.4rem;
+        text-align: center;
+    }
+
+    .app-icon {
+        width: 56px;
+        height: 56px;
+        min-width: 56px;
+    }
+
+    .app-info {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .app-name {
+        flex: 0 1 auto;
+    }
+}
