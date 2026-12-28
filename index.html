@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="main.css?v=20261228">
+    <link rel="stylesheet" href="main.css?v=20261228b">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="img/Icon.png">
@@ -32,7 +32,7 @@
         <section class="apps-section">
             <h2 class="apps-section-title">My Games</h2>
             <a href="moongen/" class="app-card studio-card">
-                <img src="moongen/img/touch.png" alt="" class="studio-icon" width="180" height="180">
+                <img src="moongen/img/touch.png?v=2" alt="" class="studio-icon" width="180" height="180">
                 <span class="studio-name">Moongen Studios</span>
                 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
@@ -52,21 +52,193 @@
             </div>
         </section>
 
-        <section class="filter-card">
-            <div class="filter-grid">
-                <button class="filter-button" data-filter="ai,research">
-                    <i class="fa-solid fa-robot"></i>
-                    <span>AI & Research</span>
-                </button>
-                <button class="filter-button" data-href="moongen/">
-                    <i class="fa-solid fa-gamepad"></i>
-                    <span>Games</span>
-                </button>
+        <h2 class="apps-section-title projects-title" id="projects">Projects</h2>
+
+        <section class="project-row" data-categories="research">
+            <div class="project-info">
+                <h2 class="project-title">Q1 Journal Paper</h2>
+                <p class="project-description">
+                    In this paper, we evaluated how the passthrough feature of the Meta Quest 3 affects users performing everyday tasks by examining participant performance in activities such as walking, 
+                    solving puzzles, playing office basketball, and drawing. Our results show that passthrough negatively affected task efficiency and accuracy: participants completed tasks more slowly, 
+                    made more errors, and reported motion sickness and depth misperception. These findings highlight the need for improvements in rendering, calibration, and latency reduction to make passthrough 
+                    MR more effective in real-world contexts.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">VR/AR</span>
+                    <span class="tech-tag">Meta Quest</span>
+                    <span class="tech-tag">3D Development</span>
+                    <span class="tech-tag">Q1 Journey Article</span>
+                    <span class="tech-tag">Data Analyses</span>
+                    <span class="tech-tag">Journal</span>
+                    <span class="tech-tag">Research</span>
+                </div>
+                <div class="project-actions" style="margin-top: 1.5rem;">
+                    <a href="https://www.tandfonline.com/doi/full/10.1080/10447318.2025.2575889" target="_blank" rel="noopener" 
+                       class="project-button" 
+                       style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; border: 1px solid #1e40af;">
+                        <i class="fas fa-external-link-alt"></i>
+                        Read Journal Article
+                    </a>
+                </div>
+            </div>
+            <div class="project-screenshots">
+                <img src="img/metaquest1.png" alt="Project Screenshot 1" class="screenshot">
+                <img src="img/metaquest2.png" alt="Project Screenshot 2" class="screenshot">
+                <img src="img/metaquest3.png" alt="Project Screenshot 3" class="screenshot">
+            </div>
+        </section>
+
+        <section class="project-row" data-categories="cloud,ai">
+            <div class="project-info">
+                <h2 class="project-title">AI Interviewer AWS Project</h2>
+                <p class="project-description">
+                    This project is a cloud-based CV analyzer built with AWS. Users upload their résumé (PDF/DOCX) via a static web frontend, which sends the file to S3 through a presigned URL. 
+                    A Lambda function then extracts the text using Amazon Textract, and another Lambda powered by Amazon Bedrock parses the text into structured JSON (name, contact details, skills, 
+                    experience, education). Finally, an ATS scoring function compares the parsed CV against a given job description to highlight strengths and missing keywords. The frontend 
+                    guides the user through upload, parsing, and scoring, while the backend is serverless, secure, and scalable through API Gateway and Lambda. Then Bedrock Ai mocks an interview with the user accordingly.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">AWS</span>
+                    <span class="tech-tag">Cloud Engineering</span>
+                    <span class="tech-tag">AI Engineering</span>
+                    <span class="tech-tag">API Gateway</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">S3 Bucket</span>
+                    <span class="tech-tag">Lambda</span>
+                    <span class="tech-tag">Bedrock AI</span>
+                    <span class="tech-tag">IAM</span>
+                </div>
+                <div class="project-actions" style="margin-top: 1.5rem;">
+                    <a href="https://aws.plainenglish.io/how-i-used-aws-to-build-an-ai-powered-resume-scoring-and-mock-interview-system-f64ca0214828" target="_blank" rel="noopener" 
+                       class="project-button" 
+                       style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; border: 1px solid #1e40af;">
+                        <i class="fas fa-external-link-alt"></i>
+                        Read Medium article
+                    </a>
+                </div>
+            </div>
+            <div class="project-screenshots">
+                <img src="img/ats1.png" alt="Match3 Screenshot 1" class="screenshot">
+                <img src="img/ats2.png" alt="Match3 Screenshot 2" class="screenshot">
+                <img src="img/ats3.png" alt="Match3 Screenshot 3" class="screenshot">
+                <img src="img/ats4.png" alt="Match3 Screenshot 4" class="screenshot">
+            </div>
+        </section>
+
+        <section class="project-row" data-categories="cloud,ai">
+            <div class="project-info">
+                <h2 class="project-title">Text To Shape AWS Project</h2>
+                <p class="project-description">
+                    This project combines cloud engineering, AI, and security on AWS. Primarily for fun and learning.
+                    I built a Flask API on EC2 that takes natural language input, uses AWS Bedrock to turn it into a JSON command, 
+                    and then draws the requested shape with Python Pillow. The image is saved in S3, 
+                    and users get a presigned URL that expires after 10 minutes. To keep it secure, I applied 
+                    IAM least privilege, input validation, rate limiting, and CloudWatch monitoring. 
+                    I could have used services like Lambda, SageMaker, or Route 53 with a domain and HTTPS, but I avoided them to stay simple and within Free Tier. 
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">AWS</span>
+                    <span class="tech-tag">Cloud Engineering</span>
+                    <span class="tech-tag">AI Engineering</span>
+                    <span class="tech-tag">StreamLit</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">S3 Bucket</span>
+                    <span class="tech-tag">EC2 Server</span>
+                    <span class="tech-tag">Bedrock AI</span>
+                    <span class="tech-tag">IAM</span>
+                </div>
+                <div class="project-actions" style="margin-top: 1.5rem;">
+                    <a href="https://medium.com/aws-in-plain-english/build-your-first-cloud-ai-engineering-project-aws-b85e8314f24f" target="_blank" rel="noopener" 
+                       class="project-button" 
+                       style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; border: 1px solid #1e40af;">
+                        <i class="fas fa-external-link-alt"></i>
+                        Read Medium article
+                    </a>
+                </div>
+            </div>
+            <div class="project-screenshots">
+                <img src="img/Step-1-User-Input-The-Creative-Seed.png" alt="Match3 Screenshot 1" class="screenshot">
+                <img src="img/Step-2-Flask-API-on-EC2-Receives-Request.png" alt="Match3 Screenshot 2" class="screenshot">
+                <img src="img/Step-3-Flask-API-Calls-AWS-Bedrock.png" alt="Match3 Screenshot 3" class="screenshot">
+                <img src="img/Step-4-Pillow-Library-Draws-Image.png" alt="Match3 Screenshot 4" class="screenshot">
+                <img src="img/Step-5-S3-Upload-and-Presigned-URL-Generation.png" alt="Match3 Screenshot 5" class="screenshot">
+                <img src="img/Step-6-Return-Presigned-URL-to-User.png" alt="Match3 Screenshot 6" class="screenshot">
+                <img src="img/step9.png" alt="Match3 Screenshot 5" class="screenshot">
+                <img src="img/step10.png" alt="Match3 Screenshot 6" class="screenshot">
+            </div>
+        </section>
+
+        <section class="project-row" data-categories="ai,research">
+            <div class="project-info">
+                <h2 class="project-title">CBIR for fashion</h2>
+                <p class="project-description">
+                    This project uses huge database of fashion images to create a CBIR (Content Based Image Retrieval) system.
+                    It lets user to choose an image (product) and finds similar images from the database.
+                    It uses classic methods and CNN model to extract features from images and a KNN model to retrieve similar images.
+                    It also uses ML Tuning to find the best hyperparameter for the model.
+                    It uses several accuracy metrics to measure the success rate.
+                    It uses labels of found images to measure the accuracy.
+                    It also labels the chosen image.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">TensorFlow</span>
+                    <span class="tech-tag">Image Processing</span>
+                    <span class="tech-tag">CBIR</span>
+                    <span class="tech-tag">ML Tuning</span>
+                    <span class="tech-tag">Accuracy Metrics</span>
+                </div>
+                <div class="project-actions" style="margin-top: 1.5rem;">
+                    <a href="https://github.com/BarisAygen/Machine-Learning-CBIR-for-fashion" target="_blank" rel="noopener" 
+                       class="project-button" 
+                       style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; border: 1px solid #1e40af;">
+                        <i class="fab fa-github"></i>
+                        Open in Github
+                    </a>
+                </div>
+            </div>
+            <div class="project-screenshots">
+                <img src="img/imageclass1.png" alt="Project Screenshot 1" class="screenshot">
+                <img src="img/imageclass2.png" alt="Project Screenshot 2" class="screenshot">
+                <img src="img/imageclass3.png" alt="Project Screenshot 3" class="screenshot">
+            </div>
+        </section>
+
+        <section class="project-row" data-categories="ai,research">
+            <div class="project-info">
+                <h2 class="project-title">Gesture Detection</h2>
+                <p class="project-description">
+                    This project is a gesture detection system made with OpenCV and MediaPipe.
+                    It lets users to use their hand gestures to control the computer.
+                    They can open the gallery, scroll 4 directions, select and click on an image.
+                    They can zoom in-out or rotate the images via face camera.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Computer Vision</span>
+                    <span class="tech-tag">Machine Learning</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">OpenCV</span>
+                    <span class="tech-tag">MediaPipe</span>
+                    <span class="tech-tag">Gesture Recognition</span>
+                </div>
+                <div class="project-actions" style="margin-top: 1.5rem;">
+                    <a href="https://github.com/BarisAygen/Human-Computer-Interaction" target="_blank" rel="noopener" 
+                       class="project-button" 
+                       style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white; padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; border: 1px solid #1e40af;">
+                        <i class="fab fa-github"></i>
+                        Open in Github
+                    </a>
+                </div>
+            </div>
+            <div class="project-screenshots">
+                <img src="img/gesture1.png" alt="Project Screenshot 1" class="screenshot">
+                <img src="img/gesture2.png" alt="Project Screenshot 2" class="screenshot">
+                <img src="img/gesture3.png" alt="Project Screenshot 3" class="screenshot">
             </div>
         </section>
     </main>
 
     <script src="header.js"></script>
-    <script src="main.js?v=20261228"></script>
+    <script src="main.js?v=20261228b"></script>
 </body>
 </html>

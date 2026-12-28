@@ -245,6 +245,10 @@ body {
     box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
 }
 
+.projects-title {
+    margin: 0 0 -1rem 0.5rem;
+}
+
 .about-card {
     background: white;
     border-radius: 20px;
@@ -269,55 +273,6 @@ body {
 .about-text {
     display: table-cell;
     vertical-align: top;
-}
-
-.filter-card {
-    background: white;
-    border-radius: 20px;
-    padding: 2rem;
-    margin-bottom: 2.5rem;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
-    border: 1px solid rgba(59, 130, 246, 0.1);
-}
-
-.filter-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-}
-
-.filter-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-    padding: 5rem 1.25rem;
-    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
-    color: #1e40af;
-    border: 1px solid rgba(59, 130, 246, 0.3);
-    border-radius: 14px;
-    cursor: pointer;
-    font-weight: 600;
-    transition: all 0.25s ease;
-    width: 100%;
-}
-
-.filter-button i {
-    font-size: 2rem;
-}
-
-.filter-button span {
-    font-size: 3rem;
-    line-height: 1;
-}
-
-.filter-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 24px rgba(59, 130, 246, 0.2);
-}
-
-.filter-button:active {
-    transform: translateY(0);
 }
 
 .project-row {
@@ -558,26 +513,9 @@ body {
         padding: 2rem;
     }
 
-    .filter-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 0.75rem;
-    }
     
-    .filter-button {
-        padding: 2.5rem 0.75rem;
-        flex-direction: column;
-        text-align: center;
-    }
     
-    .filter-button i {
-        font-size: 1.5rem;
-        margin-bottom: 0.5rem;
-    }
     
-    .filter-button span {
-        font-size: 1.1rem;
-        line-height: 1.2;
-    }
     
     .project-screenshots {
         gap: 0.75rem;
@@ -655,35 +593,15 @@ body {
         font-size: 1rem;
     }
 
-    .filter-grid {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-    }
     
-    .filter-button {
-        padding: 2rem 1rem;
-        flex-direction: row;
-        gap: 1rem;
-    }
     
-    .filter-button i {
-        font-size: 1.5rem;
-        margin-bottom: 0;
-    }
     
-    .filter-button span {
-        font-size: 1.2rem;
-    }
     
     .main-content {
         padding: 1.5rem 0.75rem;
     }
     
     .about-card,
-    .filter-card {
-        padding: 1.25rem;
-        margin-bottom: 2rem;
-    }
 
     .apps-section {
         padding: 0.85rem 0.75rem;
@@ -720,7 +638,6 @@ body {
         font-size: 0.75rem;
     }
 }
-
 
 html {
     scroll-behavior: smooth; 

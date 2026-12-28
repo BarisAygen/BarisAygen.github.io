@@ -145,25 +145,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Navigate to projects with filter from index buttons
-    const filterButtons = document.querySelectorAll('.filter-button');
-    console.log('Found filter buttons:', filterButtons.length);
-    if (filterButtons.length > 0) {
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                if (btn.dataset.href) {
-                    window.location.href = btn.dataset.href;
-                    return;
-                }
-                const filter = btn.getAttribute('data-filter');
-                console.log('Button clicked, filter:', filter);
-                const url = 'projects.html?category=' + encodeURIComponent(filter);
-                console.log('Navigating to:', url);
-                window.location.href = url;
-            });
-        });
-    }
-
     // If on projects page, filter by ?category=
     const isProjects = /\/projects\.html?$/.test(window.location.pathname) || document.title.toLowerCase().includes('projects');
     if (isProjects) {
