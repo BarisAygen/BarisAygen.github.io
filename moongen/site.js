@@ -11,6 +11,8 @@ let lang = store.get() || (navigator.language.startsWith('tr') ? 'tr' : 'en');
 function speak() {
   document.documentElement.lang = lang;
   $$('[data-en]').forEach((e) => (e.textContent = e.dataset[lang]));
+  // the pictures with writing on them exist in both languages
+  $$('[data-img]').forEach((e) => { const src = `img/${lang === 'tr' ? 'tr/' : ''}${e.dataset.img}.webp?v=20`; if (e.getAttribute('src') !== src) e.src = src; });
   $$('[data-alt-en]').forEach((e) => (e.alt = e.getAttribute('data-alt-' + lang)));
   $$('[data-label-en]').forEach((e) => e.setAttribute('aria-label', e.getAttribute('data-label-' + lang)));
   $('#lang').textContent = lang === 'tr' ? 'EN' : 'TR';

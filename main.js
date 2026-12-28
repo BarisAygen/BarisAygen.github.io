@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const projectRows = document.querySelectorAll('.project-row');
     const observerOptions = {
-        threshold: 0.1,
+        threshold: 0, // a share of the row would never be reached by a page-long one, such as the privacy policy
         rootMargin: '0px 0px -50px 0px'
     };
 
