@@ -172,6 +172,25 @@ body {
     box-shadow: 0 8px 24px rgba(59, 130, 246, 0.12);
 }
 
+.studio-card {
+    gap: 1.25rem;
+    color: #1e40af;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.studio-icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+}
+
+.studio-name {
+    flex: 1;
+    min-width: 0;
+}
+
 .app-icon {
     width: 56px;
     height: 56px;

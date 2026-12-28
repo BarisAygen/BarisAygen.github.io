@@ -151,6 +151,10 @@ document.addEventListener('DOMContentLoaded', function() {
     if (filterButtons.length > 0) {
         filterButtons.forEach(btn => {
             btn.addEventListener('click', () => {
+                if (btn.dataset.href) {
+                    window.location.href = btn.dataset.href;
+                    return;
+                }
                 const filter = btn.getAttribute('data-filter');
                 console.log('Button clicked, filter:', filter);
                 const url = 'projects.html?category=' + encodeURIComponent(filter);
