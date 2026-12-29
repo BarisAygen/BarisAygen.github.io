@@ -7,17 +7,19 @@ $$('[data-studio]').forEach((e) => (e.textContent = STUDIO));
 
 // --- language: the visitor's own, or the one they picked
 const store = { get: () => { try { return localStorage.lang; } catch { return null; } }, set: (v) => { try { localStorage.lang = v; } catch {} } };
-let lang = store.get() || (navigator.language.startsWith('tr') ? 'tr' : 'en');
+const LANGS = [...$('#lang').options].map((o) => o.value), DRAWN = { ml: ['en', 'tr', 'ja', 'de'] };
+const known = (l) => LANGS.find((x) => x.slice(0, 2) === String(l).slice(0, 2).toLowerCase());
+let lang = known(store.get()) || (navigator.languages || [navigator.language]).map(known).find(Boolean) || 'en';
+const say = (en, tr) => (lang === 'tr' ? tr : (WORDS[lang] || {})[en] || en);
 function speak() {
   document.documentElement.lang = lang;
-  $$('[data-en]').forEach((e) => (e.textContent = e.dataset[lang]));
-  // the pictures with writing on them exist in both languages
-  $$('[data-img]').forEach((e) => { const src = `img/${lang === 'tr' ? 'tr/' : ''}${e.dataset.img}.webp?v=20`; if (e.getAttribute('src') !== src) e.src = src; });
-  $$('[data-alt-en]').forEach((e) => (e.alt = e.getAttribute('data-alt-' + lang)));
-  $$('[data-label-en]').forEach((e) => e.setAttribute('aria-label', e.getAttribute('data-label-' + lang)));
-  $('#lang').textContent = lang === 'tr' ? 'EN' : 'TR';
+  $$('[data-en]').forEach((e) => (e.textContent = say(e.dataset.en, e.dataset.tr)));
+  // the pictures with writing on them exist in every language their game's store page has
+  $$('[data-img]').forEach((e) => { const l = (DRAWN[e.dataset.img.slice(0, 2)] || LANGS).includes(lang) ? lang : 'en', src = `img/${l === 'en' ? '' : l + '/'}${e.dataset.img}.webp?v=20`; if (e.getAttribute('src') !== src) e.src = src; });
+  $$('[data-alt-en]').forEach((e) => (e.alt = say(e.getAttribute('data-alt-en'), e.getAttribute('data-alt-tr'))));
+  $('#lang').value = lang;
 }
-$('#lang').onclick = () => { store.set((lang = lang === 'tr' ? 'en' : 'tr')); speak(); tail(); };
+$('#lang').onchange = (e) => { store.set((lang = e.target.value)); speak(); tail(); };
 
 // --- the moon that turns into a red panda, point by point, as in the games' intro
 const N = 256, ruler = document.createElementNS(NS, 'path');

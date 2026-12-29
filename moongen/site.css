@@ -17,7 +17,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .brand img{width:46px;height:46px}
 .top nav{display:flex;gap:8px;align-items:center}
 .top nav a,.top nav button{padding:10px 12px;font-weight:650;text-decoration:none}
-.top nav a:hover,.top nav button:hover,.link:hover{color:var(--fur)}
+#lang{font:650 1em Onest,system-ui,sans-serif;color:inherit;background:none;border:0;padding:10px 4px;cursor:pointer;text-align:right}
+#lang option{color:var(--night);background:var(--cream)}
+#lang:hover,.top nav a:hover,.top nav button:hover,.link:hover{color:var(--fur)}
 
 main{position:relative;isolation:isolate}
 section,footer{position:relative;padding:clamp(80px,12vw,170px) var(--side)}
@@ -40,6 +42,12 @@ section::before,footer::before{content:"";position:absolute;inset:0;z-index:-2;b
 .hero{min-height:100svh;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:2vw;padding-block:90px 60px}
 h1,h2,.bye{text-wrap:balance}
 h1{font:clamp(2.5rem,5.3vw,5.6rem)/1.04 Dela,sans-serif;letter-spacing:-.015em}
+/* the display face has no Chinese, Japanese or Korean letters */
+:is(:lang(ja),:lang(ko),:lang(zh)):is(h1,.bye){font-family:"Hiragino Sans","Apple SD Gothic Neo","PingFang TC","Noto Sans CJK JP",system-ui,sans-serif;font-weight:900;line-height:1.2;letter-spacing:0;font-size:clamp(2.1rem,4.3vw,4.6rem)}
+:lang(zh):is(h1,.bye){font-family:"PingFang TC","Noto Sans CJK TC","Microsoft JhengHei",system-ui,sans-serif}
+:lang(ja){word-break:auto-phrase}
+:lang(ko){word-break:keep-all}
+:lang(de) h1,:lang(fr) h1{font-size:clamp(2.2rem,4.6vw,4.9rem)}
 h1 span,h1 em{display:block;font-style:normal}
 h1 span{color:var(--moon)}
 h1 em{color:var(--fur)}
