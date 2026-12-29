@@ -10,7 +10,7 @@ const WORDS = {
   "Five rival kingdoms march on your wall. Draft a card, build a tower, post your soldiers and protect the Time Stone. Lost? Use the Time Stone to go back in time and try again.": "五つの敵国が城壁に迫る。カードを選び、塔を建て、兵を配置し、時の石を守れ。負けた？時の石で時を戻し、もう一度挑もう。",
   "Coming to iPhone and iPad": "iPhone・iPadで近日登場",
   "Draft your kingdom: choosing one of three cards": "王国づくり：3枚のカードから1枚を選ぶ",
-  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "五つの敵国：死者の王と骨のTレックスが城壁に迫る",
+  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "五つの敵国：城壁の骨のTレックスに煮えた油が降り注ぐ",
   "Hold the wall: archers shoot a werewolf on the wall while tiger riders and wolves charge the gate": "城壁を守れ：敵がはしごで登り、弓兵が城壁の人狼と戦う",
   "Steal their power: taking a card of the fallen kingdom": "敵の力を奪え：滅びた王国のカードを手に入れる",
   "A blue dragon breathes fire while three heroes strike it": "青いドラゴンが炎を吐き、三人の英雄が斬りかかる",
@@ -34,7 +34,7 @@ const WORDS = {
   "Contact": "お問い合わせ",
   "Privacy": "プライバシー",
   "Close": "閉じる",
-  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "にぎわう食堂。隣人たちがテーブルで食事をし、牛とガチョウが給仕する"
+  "A full dining hall: neighbours eat and chat at the tables while a cow carries a covered plate": "にぎわう食堂。隣人たちがテーブルで食べながらおしゃべりし、牛が料理を運ぶ"
  },
  "ko": {
   "The moon is up.": "달이 떴다.",
@@ -46,7 +46,7 @@ const WORDS = {
   "Five rival kingdoms march on your wall. Draft a card, build a tower, post your soldiers and protect the Time Stone. Lost? Use the Time Stone to go back in time and try again.": "다섯 적국이 성벽으로 몰려온다. 카드를 고르고, 탑을 세우고, 병사를 배치해 시간의 돌을 지켜라. 졌다면? 시간의 돌로 과거로 돌아가 다시 도전하자.",
   "Coming to iPhone and iPad": "iPhone 및 iPad로 출시 예정",
   "Draft your kingdom: choosing one of three cards": "왕국 만들기: 카드 세 장 중 하나 고르기",
-  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "다섯 적국: 망자의 왕과 뼈 티렉스가 성벽으로 다가온다",
+  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "다섯 적국: 성벽의 뼈 티렉스 위로 끓는 기름이 쏟아진다",
   "Hold the wall: archers shoot a werewolf on the wall while tiger riders and wolves charge the gate": "성벽을 지켜라: 적이 사다리로 오르고 궁수가 성벽 위 늑대인간과 싸운다",
   "Steal their power: taking a card of the fallen kingdom": "적의 힘을 빼앗아라: 무너진 왕국의 카드 얻기",
   "A blue dragon breathes fire while three heroes strike it": "푸른 용이 불을 뿜고 세 영웅이 공격한다",
@@ -70,7 +70,7 @@ const WORDS = {
   "Contact": "문의",
   "Privacy": "개인정보",
   "Close": "닫기",
-  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "손님으로 가득한 식당. 이웃들이 식탁에서 먹고 소와 거위가 음식을 나른다"
+  "A full dining hall: neighbours eat and chat at the tables while a cow carries a covered plate": "손님으로 가득한 식당. 이웃들이 먹으며 이야기하고 소가 음식을 나른다"
  },
  "de": {
   "The moon is up.": "Der Mond ist aufgegangen.",
@@ -82,7 +82,7 @@ const WORDS = {
   "Five rival kingdoms march on your wall. Draft a card, build a tower, post your soldiers and protect the Time Stone. Lost? Use the Time Stone to go back in time and try again.": "Fünf feindliche Königreiche marschieren auf deine Mauer zu. Wähle eine Karte, baue einen Turm, stelle deine Soldaten auf und beschütze den Zeitstein. Verloren? Reise mit dem Zeitstein zurück und versuche es noch einmal.",
   "Coming to iPhone and iPad": "Demnächst für iPhone und iPad",
   "Draft your kingdom: choosing one of three cards": "Baue dein Königreich: eine von drei Karten wählen",
-  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "Fünf feindliche Königreiche: der König der Toten und ein Knochen-T-Rex vor der Mauer",
+  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "Fünf feindliche Königreiche: siedendes Öl ergießt sich über einen Knochen-T-Rex an der Mauer",
   "Hold the wall: archers shoot a werewolf on the wall while tiger riders and wolves charge the gate": "Halte die Mauer: Feinde klettern auf Leitern, Bogenschützen kämpfen oben gegen einen Werwolf",
   "Steal their power: taking a card of the fallen kingdom": "Nimm dir ihre Macht: eine Karte des gefallenen Königreichs",
   "A blue dragon breathes fire while three heroes strike it": "Ein blauer Drache speit Feuer, während drei Helden auf ihn einschlagen",
@@ -106,7 +106,7 @@ const WORDS = {
   "Contact": "Kontakt",
   "Privacy": "Datenschutz",
   "Close": "Schließen",
-  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "Ein voller Speisesaal: Nachbarn essen an den Tischen, eine Kuh und eine Gans bedienen"
+  "A full dining hall: neighbours eat and chat at the tables while a cow carries a covered plate": "Ein voller Speisesaal: Nachbarn essen und plaudern an den Tischen, eine Kuh trägt das Essen"
  },
  "fr": {
   "The moon is up.": "La lune est levée.",
@@ -118,7 +118,7 @@ const WORDS = {
   "Five rival kingdoms march on your wall. Draft a card, build a tower, post your soldiers and protect the Time Stone. Lost? Use the Time Stone to go back in time and try again.": "Cinq royaumes rivaux marchent sur ton mur. Choisis une carte, bâtis une tour, place tes soldats et protège la Pierre du Temps. Perdu ? Remonte le temps grâce à elle et réessaie.",
   "Coming to iPhone and iPad": "Bientôt sur iPhone et iPad",
   "Draft your kingdom: choosing one of three cards": "Bâtis ton royaume : choisir une carte parmi trois",
-  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "Cinq royaumes ennemis : le roi des morts et un T-Rex d’os devant le mur",
+  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "Cinq royaumes ennemis : l’huile bouillante coule sur un T-Rex d’os au pied du mur",
   "Hold the wall: archers shoot a werewolf on the wall while tiger riders and wolves charge the gate": "Tiens le mur : les ennemis grimpent aux échelles, les archers affrontent un loup-garou en haut",
   "Steal their power: taking a card of the fallen kingdom": "Vole leur pouvoir : prendre une carte du royaume vaincu",
   "A blue dragon breathes fire while three heroes strike it": "Un dragon bleu crache le feu pendant que trois héros le frappent",
@@ -142,7 +142,7 @@ const WORDS = {
   "Contact": "Contact",
   "Privacy": "Confidentialité",
   "Close": "Fermer",
-  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "Une salle à manger pleine : les voisins mangent à table, une vache et une oie font le service"
+  "A full dining hall: neighbours eat and chat at the tables while a cow carries a covered plate": "Une salle à manger pleine : les voisins mangent et bavardent, une vache apporte un plat"
  },
  "zh-Hant": {
   "The moon is up.": "月亮升起來了。",
@@ -154,7 +154,7 @@ const WORDS = {
   "Five rival kingdoms march on your wall. Draft a card, build a tower, post your soldiers and protect the Time Stone. Lost? Use the Time Stone to go back in time and try again.": "五個敵國正向你的城牆進軍。選牌、建塔、部署士兵，守住時光之石。輸了？用時光之石回到過去，再試一次。",
   "Coming to iPhone and iPad": "即將登陸 iPhone 與 iPad",
   "Draft your kingdom: choosing one of three cards": "打造王國：三張牌中選一張",
-  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "五個敵國：亡者之王與白骨暴龍逼近城牆",
+  "Five enemy kingdoms: boiling oil pours on a bone T-Rex at the wall": "五個敵國：滾油澆在城牆邊的白骨暴龍身上",
   "Hold the wall: archers shoot a werewolf on the wall while tiger riders and wolves charge the gate": "守住城牆：敵人攀梯而上，弓箭手在牆上對抗狼人",
   "Steal their power: taking a card of the fallen kingdom": "奪取他們的力量：取得敗亡王國的一張牌",
   "A blue dragon breathes fire while three heroes strike it": "藍龍噴火，三位英雄同時進攻",
@@ -178,6 +178,6 @@ const WORDS = {
   "Contact": "聯絡我們",
   "Privacy": "隱私權",
   "Close": "關閉",
-  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "座無虛席的食堂：鄰居們在桌邊用餐，乳牛和鵝負責上菜"
+  "A full dining hall: neighbours eat and chat at the tables while a cow carries a covered plate": "座無虛席的食堂：鄰居們邊吃邊聊，乳牛端著菜"
  }
 };

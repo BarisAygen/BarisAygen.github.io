@@ -15,7 +15,7 @@ function speak() {
   document.documentElement.lang = lang;
   $$('[data-en]').forEach((e) => (e.textContent = say(e.dataset.en, e.dataset.tr)));
   // the pictures with writing on them exist in every language
-  $$('[data-img]').forEach((e) => { const src = `img/${lang === 'en' ? '' : lang + '/'}${e.dataset.img}.webp?v=20`; if (e.getAttribute('src') !== src) e.src = src; });
+  $$('[data-img]').forEach((e) => { const src = `img/${lang === 'en' ? '' : lang + '/'}${e.dataset.img}.webp?v=21`; if (e.getAttribute('src') !== src) e.src = src; });
   $$('[data-alt-en]').forEach((e) => (e.alt = say(e.getAttribute('data-alt-en'), e.getAttribute('data-alt-tr'))));
   $('#lang').value = lang;
 }
