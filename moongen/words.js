@@ -19,7 +19,6 @@ const WORDS = {
   "Heal at a price: choosing one of three curses": "回復には代償を：三つの呪いから一つを選ぶ",
   "Dodge the beam: a giant spider takes aim": "光線をかわせ：巨大グモが狙いを定める",
   "Grow stronger: the skill tree of the Raven Witch": "もっと強く：鴉の魔女のスキルツリー",
-  "A smiling stone giant and four animal neighbours around a farmer": "農夫を囲む、ほほえむ石の巨人と四匹の動物の隣人",
   "A village under the mist, and an inn that needs you. Mend the houses, cook for travellers, make friends with 24 neighbours. Then a giant steps on the grocery, a hiccuping dragon sets the fields alight and a goblin steals every sock: twelve kinds of disaster, and a village to put back together.": "霧に包まれた村と、あなたを待つ宿屋。家を直し、旅人に料理をふるまい、24人の隣人と仲良くなろう。すると巨人が食料品店を踏み、しゃっくりするドラゴンが畑を燃やし、ゴブリンが靴下を全部盗んでいく。12種類の災難と、立て直すべき村。",
   "Run your inn: guests eating at the tables": "宿屋を切り盛り：テーブルで食事をするお客さん",
   "Grow and harvest: a field full of crops": "育てて収穫：作物でいっぱいの畑",
@@ -34,7 +33,8 @@ const WORDS = {
   "Good night.": "おやすみなさい。",
   "Contact": "お問い合わせ",
   "Privacy": "プライバシー",
-  "Close": "閉じる"
+  "Close": "閉じる",
+  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "にぎわう食堂。隣人たちがテーブルで食事をし、牛とガチョウが給仕する"
  },
  "ko": {
   "The moon is up.": "달이 떴다.",
@@ -55,7 +55,6 @@ const WORDS = {
   "Heal at a price: choosing one of three curses": "회복의 대가: 세 가지 저주 중 하나 고르기",
   "Dodge the beam: a giant spider takes aim": "광선을 피하라: 거대 거미가 조준한다",
   "Grow stronger: the skill tree of the Raven Witch": "더 강해져라: 까마귀 마녀의 스킬 트리",
-  "A smiling stone giant and four animal neighbours around a farmer": "농부를 둘러싼 웃는 돌거인과 네 동물 이웃",
   "A village under the mist, and an inn that needs you. Mend the houses, cook for travellers, make friends with 24 neighbours. Then a giant steps on the grocery, a hiccuping dragon sets the fields alight and a goblin steals every sock: twelve kinds of disaster, and a village to put back together.": "안개 속 마을과 당신이 필요한 여관. 집을 고치고, 여행자에게 요리해 주고, 이웃 24명과 친구가 되자. 그러다 거인이 식료품점을 밟고, 딸꾹질하는 용이 밭에 불을 내고, 고블린이 양말을 몽땅 훔쳐 간다. 열두 가지 재난, 그리고 다시 일으켜 세울 마을.",
   "Run your inn: guests eating at the tables": "여관 운영: 식탁에서 식사하는 손님들",
   "Grow and harvest: a field full of crops": "심고 거두기: 작물로 가득한 밭",
@@ -70,7 +69,8 @@ const WORDS = {
   "Good night.": "잘 자요.",
   "Contact": "문의",
   "Privacy": "개인정보",
-  "Close": "닫기"
+  "Close": "닫기",
+  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "손님으로 가득한 식당. 이웃들이 식탁에서 먹고 소와 거위가 음식을 나른다"
  },
  "de": {
   "The moon is up.": "Der Mond ist aufgegangen.",
@@ -91,7 +91,6 @@ const WORDS = {
   "Heal at a price: choosing one of three curses": "Heilung hat ihren Preis: einen von drei Flüchen wählen",
   "Dodge the beam: a giant spider takes aim": "Weich dem Strahl aus: Eine Riesenspinne zielt",
   "Grow stronger: the skill tree of the Raven Witch": "Werde stärker: der Talentbaum der Rabenhexe",
-  "A smiling stone giant and four animal neighbours around a farmer": "Ein lächelnder Steinriese und vier tierische Nachbarn um einen Bauern",
   "A village under the mist, and an inn that needs you. Mend the houses, cook for travellers, make friends with 24 neighbours. Then a giant steps on the grocery, a hiccuping dragon sets the fields alight and a goblin steals every sock: twelve kinds of disaster, and a village to put back together.": "Ein Dorf im Nebel und ein Gasthaus, das dich braucht. Repariere Häuser, koche für Reisende, freunde dich mit 24 Nachbarn an. Dann tritt ein Riese auf den Laden, ein Drache mit Schluckauf setzt die Felder in Brand und ein Goblin stiehlt alle Socken: zwölf Arten von Katastrophen und ein Dorf, das wieder aufgebaut werden will.",
   "Run your inn: guests eating at the tables": "Führe dein Gasthaus: Gäste essen an den Tischen",
   "Grow and harvest: a field full of crops": "Säen und ernten: ein Feld voller Pflanzen",
@@ -106,7 +105,8 @@ const WORDS = {
   "Good night.": "Gute Nacht.",
   "Contact": "Kontakt",
   "Privacy": "Datenschutz",
-  "Close": "Schließen"
+  "Close": "Schließen",
+  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "Ein voller Speisesaal: Nachbarn essen an den Tischen, eine Kuh und eine Gans bedienen"
  },
  "fr": {
   "The moon is up.": "La lune est levée.",
@@ -127,7 +127,6 @@ const WORDS = {
   "Heal at a price: choosing one of three curses": "Se soigner a un prix : choisir une malédiction parmi trois",
   "Dodge the beam: a giant spider takes aim": "Esquive le rayon : une araignée géante te vise",
   "Grow stronger: the skill tree of the Raven Witch": "Deviens plus fort : l’arbre de talents de la Sorcière aux corbeaux",
-  "A smiling stone giant and four animal neighbours around a farmer": "Un géant de pierre souriant et quatre voisins animaux autour d’un fermier",
   "A village under the mist, and an inn that needs you. Mend the houses, cook for travellers, make friends with 24 neighbours. Then a giant steps on the grocery, a hiccuping dragon sets the fields alight and a goblin steals every sock: twelve kinds of disaster, and a village to put back together.": "Un village sous la brume et une auberge qui a besoin de toi. Répare les maisons, cuisine pour les voyageurs, lie-toi d’amitié avec 24 voisins. Puis un géant marche sur l’épicerie, un dragon qui a le hoquet met le feu aux champs et un gobelin vole toutes les chaussettes : douze sortes de catastrophes, et un village à remettre debout.",
   "Run your inn: guests eating at the tables": "Tiens ton auberge : des clients mangent à table",
   "Grow and harvest: a field full of crops": "Cultive et récolte : un champ plein de légumes",
@@ -142,7 +141,8 @@ const WORDS = {
   "Good night.": "Bonne nuit.",
   "Contact": "Contact",
   "Privacy": "Confidentialité",
-  "Close": "Fermer"
+  "Close": "Fermer",
+  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "Une salle à manger pleine : les voisins mangent à table, une vache et une oie font le service"
  },
  "zh-Hant": {
   "The moon is up.": "月亮升起來了。",
@@ -163,7 +163,6 @@ const WORDS = {
   "Heal at a price: choosing one of three curses": "治療的代價：三個詛咒中選一個",
   "Dodge the beam: a giant spider takes aim": "閃避光束：巨型蜘蛛正在瞄準",
   "Grow stronger: the skill tree of the Raven Witch": "變得更強：渡鴉女巫的技能樹",
-  "A smiling stone giant and four animal neighbours around a farmer": "微笑的石巨人與四位動物鄰居圍著農夫",
   "A village under the mist, and an inn that needs you. Mend the houses, cook for travellers, make friends with 24 neighbours. Then a giant steps on the grocery, a hiccuping dragon sets the fields alight and a goblin steals every sock: twelve kinds of disaster, and a village to put back together.": "迷霧下的村莊，和一間需要你的旅店。修房子、為旅人做菜、和24位鄰居交朋友。接著巨人一腳踩上雜貨店，打嗝的龍點燃了田地，哥布林偷走所有襪子：十二種災難，還有一座等你重建的村莊。",
   "Run your inn: guests eating at the tables": "經營旅店：客人在桌邊用餐",
   "Grow and harvest: a field full of crops": "種植與收成：滿田的作物",
@@ -178,6 +177,7 @@ const WORDS = {
   "Good night.": "晚安。",
   "Contact": "聯絡我們",
   "Privacy": "隱私權",
-  "Close": "關閉"
+  "Close": "關閉",
+  "A full dining hall: neighbours eat at the tables while a cow and a goose wait on them": "座無虛席的食堂：鄰居們在桌邊用餐，乳牛和鵝負責上菜"
  }
 };

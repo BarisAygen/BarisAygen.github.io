@@ -7,15 +7,15 @@ $$('[data-studio]').forEach((e) => (e.textContent = STUDIO));
 
 // --- language: the visitor's own, or the one they picked
 const store = { get: () => { try { return localStorage.lang; } catch { return null; } }, set: (v) => { try { localStorage.lang = v; } catch {} } };
-const LANGS = [...$('#lang').options].map((o) => o.value), DRAWN = { ml: ['en', 'tr', 'ja', 'de'] };
+const LANGS = [...$('#lang').options].map((o) => o.value);
 const known = (l) => LANGS.find((x) => x.slice(0, 2) === String(l).slice(0, 2).toLowerCase());
 let lang = known(store.get()) || (navigator.languages || [navigator.language]).map(known).find(Boolean) || 'en';
 const say = (en, tr) => (lang === 'tr' ? tr : (WORDS[lang] || {})[en] || en);
 function speak() {
   document.documentElement.lang = lang;
   $$('[data-en]').forEach((e) => (e.textContent = say(e.dataset.en, e.dataset.tr)));
-  // the pictures with writing on them exist in every language their game's store page has
-  $$('[data-img]').forEach((e) => { const l = (DRAWN[e.dataset.img.slice(0, 2)] || LANGS).includes(lang) ? lang : 'en', src = `img/${l === 'en' ? '' : l + '/'}${e.dataset.img}.webp?v=20`; if (e.getAttribute('src') !== src) e.src = src; });
+  // the pictures with writing on them exist in every language
+  $$('[data-img]').forEach((e) => { const src = `img/${lang === 'en' ? '' : lang + '/'}${e.dataset.img}.webp?v=20`; if (e.getAttribute('src') !== src) e.src = src; });
   $$('[data-alt-en]').forEach((e) => (e.alt = say(e.getAttribute('data-alt-en'), e.getAttribute('data-alt-tr'))));
   $('#lang').value = lang;
 }
